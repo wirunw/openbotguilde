@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700;800&display=swap">
 <style>
-/* Layout: one slide at a time inside a navy app shell; quick-start steps and use cases each shown on a simulated OpenBot window with numbered pins */
+/* Layout: one slide at a time inside a navy app shell; quick start, everyday use cases, then pharmacy use cases, each on a simulated OpenBot window with numbered pins */
 :root{
   --navy:#1B2F72; --royal:#2563B5; --cyan:#00AEEF; --sky:#5BB8E0;
   --bg:#F0F8FD; --surface:#FFFFFF; --tint:#D8EEF9; --fg:#1A1A2E; --muted:#5A6378; --line:#C9DDEC;
@@ -753,7 +753,7 @@ details.scn .ans b{color:var(--ok)}
 <div class="app">
   <header class="top">
     <span class="logo-box"><img class="lg" alt="Pharm Connection" width="30"></span>
-    <div class="deck">เริ่มใช้ OpenBot ใน 15 นาที · 6 use case<small>Pharm Connection Academy</small></div>
+    <div class="deck">เริ่มใช้ OpenBot ใน 15 นาที · งานทั่วไปและงานเภสัชกรรม<small>Pharm Connection Academy</small></div>
     <button class="btn btn-fs" id="fsBtn" type="button" title="เต็มจอ (กด F)" aria-label="เต็มจอ" hidden><svg id="fsIco"><use href="#i-expand"/></svg><span id="fsTxt">เต็มจอ</span></button>
     <button class="btn btn-toc" id="tocBtn" aria-haspopup="dialog"><svg><use href="#i-menu"/></svg>สารบัญ</button>
   </header>
@@ -784,7 +784,7 @@ details.scn .ans b{color:var(--ok)}
   <div class="stack">
    <div class="eyebrow" style="color:#9BE3FF">หลักสูตรเชิงปฏิบัติการ · AI agent สำหรับคนทำงานและบุคลากรสุขภาพ</div>
    <h1>เริ่มใช้ OpenBot<br><span>ใน 15 นาที</span></h1>
-   <p class="sub">ตั้งทีม AI บนเครื่องเราให้ทำงานได้จริง พร้อม 6 use case ที่หยิบไปใช้ได้เลย และกติกาความปลอดภัยที่ต้องรู้</p>
+   <p class="sub">ตั้งทีม AI บนเครื่องเราให้ทำงานได้จริง พร้อม use case งานทั่วไป 6 แบบ งานเภสัชกรรมและสุขภาพ 5 แบบ และกติกาความปลอดภัยที่ต้องรู้</p>
    <div class="who"><b>ดร.ภก.วิรุณ เวชศิริ (อ.หมี)</b><span>Pharm Connection (Thailand) Co., Ltd.</span></div>
    <div class="hint"><span class="kbd">←</span><span class="kbd">→</span> เลื่อนหน้า <span class="kbd">F</span> เต็มจอ · ปัดบนมือถือได้ · ปุ่ม "คัดลอก" ทุกกล่องใช้ได้จริง</div>
   </div>
@@ -794,12 +794,13 @@ details.scn .ans b{color:var(--ok)}
 
 <section class="slide" data-ch="เริ่มต้น" data-t="แผนที่หลักสูตร">
  <div class="wrap">
-  <div class="title-row"><div class="eyebrow">แผนที่ · กดส่วนไหนก็ได้เพื่อข้ามไป</div><h2>ลงมือก่อน เห็นตัวอย่าง แล้วค่อยล็อกห้องให้แน่น</h2></div>
-  <div class="grid g4">
-   <button class="step-btn l2" data-go="qs" style="min-height:190px"><span class="n">1</span><span class="lvl">15 นาที</span><b>Quick start</b><span>ติดตั้ง → เชื่อม AI → สร้าง agent → สั่งงานแรก → เจอไฟล์ผลงาน</span></button>
-   <button class="step-btn l3" data-go="uc" style="min-height:190px"><span class="n">2</span><span class="lvl">6 ตัวอย่าง</span><b>Use case พร้อมใช้</b><span>รายงาน · Drug safety watch · ทบทวน SOP · FAQ ร้านยา · ข้อสอบ · ตรวจ CSV</span></button>
-   <button class="step-btn l4" data-go="sf" style="min-height:190px"><span class="n">3</span><span class="lvl">ก่อนใช้จริง</span><b>ความปลอดภัย</b><span>ข้อมูลไหลไปไหน · โหมดสิทธิ์ · ข้อมูลผู้ป่วย · ไลเซนส์</span></button>
-   <button class="step-btn l5" data-go="nx" style="min-height:190px"><span class="n">4</span><span class="lvl">สัปดาห์แรก</span><b>ต่อยอด + แผน 7 วัน</b><span>มือถือ · Skills · Marketplace · ทำอะไรวันไหน</span></button>
+  <div class="title-row"><div class="eyebrow">แผนที่ · กดส่วนไหนก็ได้เพื่อข้ามไป</div><h2>ลงมือก่อน เห็นตัวอย่างงานทั่วไป ต่อยอดสู่งานวิชาชีพ แล้วล็อกห้องให้แน่น</h2></div>
+  <div class="ladder">
+   <button class="step-btn l1" data-go="qs"><span class="n">1</span><span class="lvl">15 นาที</span><b>Quick start</b><span>ติดตั้ง → เชื่อม AI → agent ตัวแรก → เจอไฟล์ผลงาน</span></button>
+   <button class="step-btn l2" data-go="uc"><span class="n">2</span><span class="lvl">ทุกอาชีพ</span><b>use case งานทั่วไป</b><span>สรุปประชุม · รายงาน · ข่าวเช้า · เฝ้าราคา · ใบเสร็จ · โพสต์</span></button>
+   <button class="step-btn l3" data-go="hc"><span class="n">3</span><span class="lvl">สายสุขภาพ</span><b>use case งานเภสัชกรรม</b><span>Drug safety watch · SOP · FAQ ร้านยา · ข้อสอบ · CSV</span></button>
+   <button class="step-btn l4" data-go="sf"><span class="n">4</span><span class="lvl">ก่อนใช้จริง</span><b>ความปลอดภัย</b><span>ข้อมูลไหลไปไหน · สิทธิ์ · ข้อมูลผู้ป่วย · ไลเซนส์</span></button>
+   <button class="step-btn l5" data-go="nx"><span class="n">5</span><span class="lvl">สัปดาห์แรก</span><b>ต่อยอด + แผน 7 วัน</b><span>มือถือ · Marketplace · ทำอะไรวันไหน</span></button>
   </div>
   <div class="tip"><img class="m" alt=""><div class="bubble"><b>อ.หมีแนะนำ</b> ถ้าจะลองตามไปด้วย ให้ใช้เครื่องทดลองหรือบัญชีผู้ใช้แยกที่ไม่มีไฟล์สำคัญ และเตรียมไฟล์ตัวอย่างที่ไม่มีข้อมูลผู้ป่วยไว้ 1 ไฟล์ครับ</div></div>
  </div>
@@ -830,7 +831,7 @@ details.scn .ans b{color:var(--ok)}
  <div class="wrap">
   <div class="title-row"><div class="eyebrow">ก่อนเริ่ม</div><h2>agent แตะไฟล์ในเครื่องได้ เลยต้องมีกติกา 4 ข้อนี้</h2></div>
   <div class="grid g4">
-   <div class="card"><div class="card-h"><span class="ico"><svg><use href="#i-user"/></svg></span><h3>ไม่ใส่ข้อมูลผู้ป่วย</h3></div><p>ห้ามมีชื่อ HN เลขบัตร วันเกิด ที่อยู่ ในงานที่ใช้ AI บนคลาวด์ (PDPA)</p></div>
+   <div class="card"><div class="card-h"><span class="ico"><svg><use href="#i-user"/></svg></span><h3>ไม่ใส่ข้อมูลส่วนตัวและความลับ</h3></div><p>รหัสผ่าน เลขบัญชี ข้อมูลลูกค้า และข้อมูลผู้ป่วย ห้ามอยู่ในงานที่ใช้ AI บนคลาวด์ (PDPA)</p></div>
    <div class="card"><div class="card-h"><span class="ico cy"><svg><use href="#i-lock"/></svg></span><h3>เครื่องแยก บัญชีแยก</h3></div><p>ห้ามติดตั้งบนเครื่องที่ต่อ HIS หรือมีไฟล์สำคัญ</p></div>
    <div class="card"><div class="card-h"><span class="ico"><svg><use href="#i-shield"/></svg></span><h3>ตั้ง Workspace only</h3></div><p>ให้ agent แก้ไฟล์ได้เฉพาะในโฟลเดอร์ของมัน และปิด Computer Use</p></div>
    <div class="card"><div class="card-h"><span class="ico cy"><svg><use href="#i-check"/></svg></span><h3>คนเซ็นอนุมัติเสมอ</h3></div><p>งานที่จะออกไปถึงผู้ป่วยหรือคนนอกองค์กร ต้องผ่านคนตรวจก่อน</p></div>
@@ -843,7 +844,7 @@ details.scn .ans b{color:var(--ok)}
 <section class="slide divider" id="qs" data-ch="1 · Quick start 15 นาที" data-t="หน้าคั่น">
  <div class="wrap"><div class="div-grid">
   <div class="stack">
-   <div class="eyebrow" style="color:#9BE3FF">ส่วนที่ 1 จาก 4</div>
+   <div class="eyebrow" style="color:#9BE3FF">ส่วนที่ 1 จาก 5</div>
    <div class="num">1</div>
    <h2>Quick start — จากศูนย์ถึงผลงานชิ้นแรกใน 15 นาที</h2>
    <p>ห้าขั้น ห้าหน้าจอ จบแล้วเราจะมี agent หนึ่งตัวที่ทำงานจริง และหาไฟล์ผลงานบนดิสก์เจอ</p>
@@ -955,9 +956,9 @@ details.scn .ans b{color:var(--ok)}
     <div class="ob"><div class="ob-side"><div class="ob-brand"><i></i>OpenBot</div><div class="ob-sec">Agents</div><div class="ob-it on"><span class="av">ส</span>ผู้ช่วยสรุปเอกสาร</div><div class="ob-it"><span class="av a5">ร</span>ผู้ช่วยรายงานโครงการ</div><div class="ob-it"><span class="av a2">D</span>DI Researcher</div><div class="ob-sec">Channels</div><div class="ob-it"># ทบทวน-sop-high-alert</div><div class="ob-sec">Automate</div><div class="ob-it">Routines</div><div class="ob-it">Workflows</div><div class="ob-sec">More</div><div class="ob-it">Marketplace</div><div class="ob-it">Settings</div></div>
      <div class="ob-main">
       <div class="ob-h"><b><span class="av">ส</span>ผู้ช่วยสรุปเอกสาร</b><span class="r"><span class="chp">Claude Code</span><span class="chp ok">Workspace only</span></span></div>
-      <div class="msg me"><div class="mw">เรา · <svg class="ic"><use href="#i-clip"/></svg> แนวทางจัดอบรม-in-service.pdf <span class="pin">1</span></div>อ่านเอกสารนี้ บอกสามเรื่องที่ฉันต้องตัดสินใจ และบันทึกสรุปไว้ใน workspace</div>
+      <div class="msg me"><div class="mw">เรา · <svg class="ic"><use href="#i-clip"/></svg> แผนจัดสัมมนาทีม.pdf <span class="pin">1</span></div>อ่านเอกสารนี้ บอกสามเรื่องที่ฉันต้องตัดสินใจ และบันทึกสรุปไว้ใน workspace</div>
       <div class="msg ai"><div class="mw"><span class="av">ส</span>ผู้ช่วยสรุปเอกสาร <span class="pin">2</span></div>เรื่องที่ต้องตัดสินใจ 1) งบต่อหัว (หน้า 3) 2) วันจัด (หน้า 5) 3) วิทยากรภายนอกหรือภายใน (หน้า 6) · ไม่แน่ใจ: ตัวเลขค่าห้องในหน้า 4 ไม่ระบุปี
-       <div class="act"><b>Activity <span class="pin">3</span></b><span><svg class="ic"><use href="#i-doc"/></svg> Read  แนวทางจัดอบรม-in-service.pdf</span><span class="aw"><svg class="ic"><use href="#i-pen"/></svg> Wrote summary.md</span></div>
+       <div class="act"><b>Activity <span class="pin">3</span></b><span><svg class="ic"><use href="#i-doc"/></svg> Read  แผนจัดสัมมนาทีม.pdf</span><span class="aw"><svg class="ic"><use href="#i-pen"/></svg> Wrote summary.md</span></div>
       </div>
       <div class="ob-in"><span>พิมพ์งานถัดไป หรือใส่คิวไว้ก่อนได้…</span><span class="obtn pri">Send</span></div>
      </div>
@@ -990,7 +991,7 @@ details.scn .ans b{color:var(--ok)}
     <div class="fd">
      <div class="fd-path">~/OpenBot/Agents/&lt;agent-id&gt;/</div>
      <div class="fd-row hl"><svg><use href="#i-doc"/></svg><b>summary.md</b><span>เมื่อสักครู่</span><span>2 KB</span></div>
-     <div class="fd-row"><svg><use href="#i-doc"/></svg>แนวทางจัดอบรม-in-service.pdf<span>เมื่อสักครู่</span><span>480 KB</span></div>
+     <div class="fd-row"><svg><use href="#i-doc"/></svg>แผนจัดสัมมนาทีม.pdf<span>เมื่อสักครู่</span><span>480 KB</span></div>
      <div class="fd-row"><svg><use href="#i-folder"/></svg>~/OpenBot/Shared<span>โฟลเดอร์กลางของทีม</span><span>—</span></div>
      <div class="fd-prev"><b>summary.md</b>1. งบต่อหัวไม่เกิน… (หน้า 3)<br>2. ช่วงวันที่เหมาะ… (หน้า 5)<br>3. วิทยากร… (หน้า 6)<br>! ไม่แน่ใจ: ค่าห้องหน้า 4 ไม่ระบุปี</div>
     </div>
@@ -1036,53 +1037,89 @@ details.scn .ans b{color:var(--ok)}
  </div>
 </section>
 
-<!-- ============ USE CASES ============ -->
-<section class="slide divider" id="uc" data-ch="2 · 6 use case พร้อมใช้" data-t="หน้าคั่น">
+<!-- ============ GENERAL USE CASES ============ -->
+<section class="slide divider" id="uc" data-ch="2 · use case งานทั่วไป" data-t="หน้าคั่น">
  <div class="wrap"><div class="div-grid">
   <div class="stack">
-   <div class="eyebrow" style="color:#9BE3FF">ส่วนที่ 2 จาก 4</div>
+   <div class="eyebrow" style="color:#9BE3FF">ส่วนที่ 2 จาก 5</div>
    <div class="num">2</div>
-   <h2>6 use case ที่หยิบไปใช้ได้พรุ่งนี้</h2>
-   <p>มี agent หนึ่งตัวแล้ว คราวนี้มาดูว่าจะให้ทำงานอะไร แต่ละตัวอย่างมีหน้าจอจำลองการตั้งค่าและ prompt ให้คัดลอก เรียงจากง่ายไปซับซ้อน</p>
-   <div class="chips"><span class="chip lv">ใช้งานจริง</span><span class="chip">agent ถาวร</span><span class="chip">Routine</span><span class="chip">ทีมใน channel</span><span class="chip">Workflows + Approval</span><span class="chip">Skills</span></div>
+   <h2>6 use case งานทั่วไป ที่คนส่วนใหญ่ได้ใช้จริง</h2>
+   <p>มี agent หนึ่งตัวแล้ว คราวนี้มาดูว่าจะให้ทำงานอะไร เริ่มจากงานที่ทุกอาชีพมี ทั้งงานเอกสาร งานติดตามข่าว และงานจัดการไฟล์</p>
+   <div class="chips"><span class="chip lv">ใช้ได้ทุกอาชีพ</span><span class="chip">สรุปประชุม</span><span class="chip">รายงานประจำสัปดาห์</span><span class="chip">ข่าวเช้า</span><span class="chip">เฝ้าราคา</span><span class="chip">ใบเสร็จ → ตาราง</span><span class="chip">บทความ → โพสต์</span></div>
   </div>
   <img class="m" alt="">
  </div></div>
 </section>
 
-<section class="slide" data-ch="2 · 6 use case พร้อมใช้" data-t="แกลเลอรี 6 use case">
+<section class="slide" data-ch="2 · use case งานทั่วไป" data-t="แกลเลอรี งานทั่วไป">
  <div class="wrap">
-  <div class="title-row"><div class="eyebrow">แกลเลอรี · กดการ์ดเพื่อดูวิธีตั้งค่า</div><h2>เลือกงานที่ใกล้ตัวที่สุด แล้วเริ่มจากตรงนั้น</h2></div>
+  <div class="title-row"><div class="eyebrow">แกลเลอรี · กดการ์ดเพื่อดูวิธีตั้งค่า</div><h2>งานที่เราทำอยู่แล้วทุกสัปดาห์ แค่ส่งต่อให้ทีม AI</h2></div>
   <div class="ucg">
-   <button class="uc" data-go="uc1" type="button"><span class="ucn">USE CASE 1 · ทุกคน</span><b>รายงานความคืบหน้าวันศุกร์</b><span>agent จำรูปแบบ ชื่อโครงการ และฉบับล่าสุดที่อนุมัติ</span><span class="tg2"><span class="tag g">agent ถาวร 1 ตัว</span></span></button>
-   <button class="uc" data-go="uc2" type="button"><span class="ucn">USE CASE 2 · เภสัชกร</span><b>Drug safety watch ทุกเช้าวันจันทร์</b><span>สรุปประกาศความปลอดภัยยาจากแหล่งที่กำหนด พร้อมลิงก์</span><span class="tg2"><span class="tag g">Routine</span></span></button>
-   <button class="uc" data-go="uc3" type="button"><span class="ucn">USE CASE 3 · หัวหน้างาน</span><b>ทบทวน SOP ยา high-alert</b><span>ค้น เขียน ตรวจ แล้วส่งเภสัชกรผู้รับผิดชอบอนุมัติ</span><span class="tg2"><span class="tag g">ทีม 4 บทบาท</span></span></button>
-   <button class="uc" data-go="uc4" type="button"><span class="ucn">USE CASE 4 · ร้านยา</span><b>FAQ ข้อมูลยาประจำเดือน</b><span>สายพานอัตโนมัติที่หยุดรอเภสัชกรกดอนุมัติ</span><span class="tg2"><span class="tag g">Workflows + Approval</span></span></button>
-   <button class="uc" data-go="uc5" type="button"><span class="ucn">USE CASE 5 · ผู้สอน</span><b>คลังข้อสอบ MCQ จาก guideline</b><span>ทำครั้งเดียว แล้วเปลี่ยนเป็นคู่มือให้ agent อื่นใช้ต่อ</span><span class="tg2"><span class="tag g">agent + Skill</span></span></button>
-   <button class="uc" data-go="uc6" type="button"><span class="ucn">USE CASE 6 · งานคุณภาพ / วิจัย</span><b>ตรวจไฟล์ CSV ที่ไม่ระบุตัวตน</b><span>หาแถวซ้ำ ช่องว่าง รูปแบบไม่สม่ำเสมอ โดยไม่แตะต้นฉบับ</span><span class="tg2"><span class="tag g">agent เดียว</span></span></button>
+   <button class="uc" data-go="g1" type="button"><span class="ucn">ทั่วไป 1 · 5 นาที</span><b>สรุปประชุม + รายการงานที่ต้องทำ</b><span>ส่งบันทึกประชุม ได้สรุปและตาราง action item กลับมา</span><span class="tg2"><span class="tag g">agent ตัวเดียว</span></span></button>
+   <button class="uc" data-go="g2" type="button"><span class="ucn">ทั่วไป 2 · ทุกวันศุกร์</span><b>รายงานความคืบหน้าประจำสัปดาห์</b><span>จำชื่อโครงการ รูปแบบ และฉบับที่หัวหน้าอนุมัติล่าสุด</span><span class="tg2"><span class="tag g">agent ถาวร</span></span></button>
+   <button class="uc" data-go="g3" type="button"><span class="ucn">ทั่วไป 3 · ทุกเช้า</span><b>Morning brief ข่าวที่เราติดตาม</b><span>สรุปข่าวจากเว็บที่เลือก รอเราอยู่ก่อนเริ่มงาน</span><span class="tg2"><span class="tag g">Routine / template</span></span></button>
+   <button class="uc" data-go="g4" type="button"><span class="ucn">ทั่วไป 4 · ทุกวัน</span><b>เฝ้าราคาสินค้าก่อนซื้อ</b><span>เทียบราคาหลายร้าน แจ้งเมื่อถูกกว่าที่ตั้งไว้</span><span class="tg2"><span class="tag g">browser + Routine</span></span></button>
+   <button class="uc" data-go="g5" type="button"><span class="ucn">ทั่วไป 5 · สิ้นเดือน</span><b>ใบเสร็จในโฟลเดอร์ → ตารางค่าใช้จ่าย</b><span>อ่านไฟล์ทั้งโฟลเดอร์ ทำตารางพร้อมยอดรวม</span><span class="tg2"><span class="tag g">งานกับไฟล์</span></span></button>
+   <button class="uc" data-go="g6" type="button"><span class="ucn">ทั่วไป 6 · ทุกครั้งที่มีบทความ</span><b>บทความ → โพสต์โซเชียล</b><span>คนเขียน คนตรวจ แล้วรอเรากดอนุมัติก่อนโพสต์</span><span class="tg2"><span class="tag g">ทีม 2 ตัว + Approval</span></span></button>
   </div>
+  <div class="callout note"><svg><use href="#i-info"/></svg><span>เรียงจากง่ายไปซับซ้อน ตัวที่ 1 ใช้ agent เดียวจาก Quick start ได้ทันที ส่วนตัวที่ 6 ใช้ทีมและด่านอนุมัติ ซึ่งเป็นพื้นฐานของ use case งานเภสัชกรรมในส่วนที่ 3</span></div>
  </div>
 </section>
 
-<section class="slide" data-ch="2 · 6 use case พร้อมใช้" data-t="ลองเลือก งานเราเหมาะกับแบบไหน">
+<section class="slide" data-ch="2 · use case งานทั่วไป" data-t="ลองเลือก งานเราเหมาะกับแบบไหน">
  <div class="wrap">
   <div class="title-row"><div class="eyebrow">ลองเล่น · กดลักษณะงานของเรา</div><h2>งานของเราเหมาะกับการตั้งค่าแบบไหน</h2></div>
   <div class="pick" id="pick">
    <button type="button" data-p="0">ถามครั้งเดียว ตรวจได้ในไม่กี่นาที</button>
    <button type="button" data-p="1">ทำซ้ำทุกสัปดาห์ ต้องจำบริบทเดิม</button>
    <button type="button" data-p="2">ต้องทำตามเวลา แม้เราไม่ได้สั่ง</button>
-   <button type="button" data-p="3">มีหลายขั้น ค้น → เขียน → ตรวจ</button>
-   <button type="button" data-p="4">ผลงานจะออกไปถึงลูกค้าหรือผู้ป่วย</button>
-   <button type="button" data-p="5">ไฟล์มีชื่อ HN หรือข้อมูลระบุตัวผู้ป่วย</button>
+   <button type="button" data-p="3">ต้องอ่านหรือจัดการไฟล์ทีละมาก ๆ</button>
+   <button type="button" data-p="4">มีคนเขียน คนตรวจ และผลงานออกไปถึงคนอื่น</button>
+   <button type="button" data-p="5">มีข้อมูลส่วนตัว ความลับ หรือข้อมูลผู้ป่วย</button>
   </div>
   <div class="pres" id="pres" aria-live="polite"><b>เลือกลักษณะงานด้านบน</b><span style="color:var(--muted)">ระบบจะแนะนำการตั้งค่าที่เหมาะ และพาไปดู use case ที่ตรงกัน</span></div>
-  <div class="tip"><img class="m" alt=""><div class="bubble"><b>อ.หมีชวนลอง</b> ให้ทุกคนนึกถึงงานที่จดไว้ตอนต้น แล้วกดลักษณะที่ตรงที่สุด ถ้าเลือกได้หลายข้อ ให้ยึดข้อที่ "เข้มที่สุด" เสมอ เช่น มีข้อมูลผู้ป่วยต้องหยุดก่อนครับ</div></div>
+  <div class="tip"><img class="m" alt=""><div class="bubble"><b>อ.หมีชวนลอง</b> นึกถึงงานที่จดไว้ตอนต้น แล้วกดข้อที่ตรงที่สุด ถ้าตรงหลายข้อ ให้ยึดข้อที่ "เข้มที่สุด" เสมอ เช่น มีข้อมูลส่วนตัวต้องหยุดคิดก่อนครับ</div></div>
  </div>
 </section>
 
-<section class="slide" id="uc1" data-ch="2 · 6 use case พร้อมใช้" data-t="UC1 รายงานวันศุกร์">
+<section class="slide" id="g1" data-ch="2 · use case งานทั่วไป" data-t="ทั่วไป 1 สรุปประชุม">
  <div class="wrap">
-  <div class="title-row"><div class="eyebrow">Use case 1 · agent ถาวร 1 ตัว</div><h2>รายงานวันศุกร์ที่ไม่ต้องเล่าบริบทใหม่ทุกสัปดาห์</h2></div>
+  <div class="title-row"><div class="eyebrow">ทั่วไป 1 · agent ตัวเดียว · ใช้ต่อจาก Quick start ได้เลย</div><h2>ประชุมจบ สรุปและรายการงานมาถึงก่อนเราเดินกลับโต๊ะ</h2></div>
+  <div class="two">
+   <div class="mock">
+    <div class="mock-bar"><span class="d d1"></span><span class="d d2"></span><span class="d d3"></span><span class="url">OpenBot · ผู้ช่วยสรุปเอกสาร</span></div>
+    <div class="ob"><div class="ob-side"><div class="ob-brand"><i></i>OpenBot</div><div class="ob-sec">Agents</div><div class="ob-it on"><span class="av">ส</span>ผู้ช่วยสรุปเอกสาร</div><div class="ob-it"><span class="av a5">ร</span>ผู้ช่วยรายงานโครงการ</div><div class="ob-it"><span class="av a2">D</span>DI Researcher</div><div class="ob-sec">Channels</div><div class="ob-it"># ทบทวน-sop-high-alert</div><div class="ob-sec">Automate</div><div class="ob-it">Routines</div><div class="ob-it">Workflows</div><div class="ob-sec">More</div><div class="ob-it">Marketplace</div><div class="ob-it">Settings</div></div>
+     <div class="ob-main">
+      <div class="ob-h"><b><span class="av">ส</span>ผู้ช่วยสรุปเอกสาร</b><span class="r"><span class="chp ok">Workspace only</span></span></div>
+      <div class="msg me"><div class="mw">เรา · <svg class="ic"><use href="#i-clip"/></svg> บันทึกประชุมทีม-จันทร์.docx <span class="pin">1</span></div>สรุปประชุมนี้ 5 บรรทัด และทำตาราง action item ว่าใครทำอะไร เสร็จเมื่อไร</div>
+      <div class="msg ai" style="max-width:100%"><div class="mw"><span class="av">ส</span>ผู้ช่วยสรุปเอกสาร <span class="pin">2</span></div>
+       <table class="mini-sheet"><thead><tr><th>งาน</th><th>ผู้รับผิดชอบ</th><th>กำหนดส่ง</th></tr></thead>
+        <tbody><tr><td>ร่างแผนงบปีหน้า</td><td>คุณเอ</td><td>ศุกร์นี้</td></tr><tr><td>จองห้องสัมมนา</td><td>คุณบี</td><td>พุธ</td></tr><tr><td>สรุปผลแบบสอบถาม</td><td class="bx">ไม่ระบุ</td><td>—</td></tr></tbody></table>
+       <div class="act"><b>Activity <span class="pin">3</span></b><span class="aw"><svg class="ic"><use href="#i-pen"/></svg> Wrote meeting-summary.md · action-items.csv</span></div>
+      </div>
+     </div>
+    </div>
+   </div>
+   <div class="stack">
+    <ul class="pins">
+     <li><span class="pin">1</span><span><b>แนบบันทึกหรือข้อความถอดเสียง</b> ไฟล์ Word, PDF หรือวางข้อความก็ได้</span></li>
+     <li><span class="pin">2</span><span><b>ได้ตาราง</b> ใครทำอะไร เสร็จเมื่อไร และชี้จุดที่ยังไม่มีเจ้าของ</span></li>
+     <li><span class="pin">3</span><span><b>ได้ไฟล์ CSV</b> เปิดใน Excel หรือ Google Sheets ต่อได้</span></li>
+    </ul>
+    <div class="prompt sm"><div class="prompt-h"><span>prompt สรุปประชุม</span><button class="btn copy" type="button">คัดลอก</button></div>
+<pre class="ptext"><span class="ctx">นี่คือบันทึกประชุมทีม &lt;ชื่อทีม&gt; วันที่ &lt;วันที่&gt;</span>
+<span class="task">สรุปประเด็นสำคัญไม่เกิน 5 บรรทัด และแยกรายการงานที่ต้องทำ
+ถ้างานไหนไม่ระบุผู้รับผิดชอบหรือกำหนดส่ง ให้เขียนว่า "ไม่ระบุ"</span>
+<span class="fmt">บันทึก meeting-summary.md และ action-items.csv (คอลัมน์ งาน, ผู้รับผิดชอบ, กำหนดส่ง)</span></pre></div>
+   </div>
+  </div>
+  <div class="mock-note"><svg><use href="#i-info"/></svg>ภาพจำลองเพื่อการสอน ไม่ใช่หน้าจอจริง · ชื่อเมนูอ้างอิงเอกสารทางการ ณ พ.ย. 2569 · ชื่อคนและงานในตารางเป็นตัวอย่างสมมติ</div>
+ </div>
+</section>
+
+<section class="slide" id="g2" data-ch="2 · use case งานทั่วไป" data-t="ทั่วไป 2 รายงานประจำสัปดาห์">
+ <div class="wrap">
+  <div class="title-row"><div class="eyebrow">ทั่วไป 2 · agent ถาวร 1 ตัว</div><h2>รายงานวันศุกร์ที่ไม่ต้องเล่าบริบทใหม่ทุกสัปดาห์</h2></div>
   <div class="two">
    <div class="mock">
     <div class="mock-bar"><span class="d d1"></span><span class="d d2"></span><span class="d d3"></span><span class="url">OpenBot · ผู้ช่วยรายงานโครงการ</span></div>
@@ -1113,9 +1150,176 @@ details.scn .ans b{color:var(--ok)}
  </div>
 </section>
 
-<section class="slide" id="uc2" data-ch="2 · 6 use case พร้อมใช้" data-t="UC2 Drug safety watch">
+<section class="slide" id="g3" data-ch="2 · use case งานทั่วไป" data-t="ทั่วไป 3 Morning brief">
  <div class="wrap">
-  <div class="title-row"><div class="eyebrow">Use case 2 · Routine งานตามเวลา</div><h2>Drug safety watch ทุกเช้าวันจันทร์ "ไม่มีอะไรใหม่" ก็เป็นคำตอบที่ดี</h2></div>
+  <div class="title-row"><div class="eyebrow">ทั่วไป 3 · Routine จาก template</div><h2>Morning brief ข่าวที่เราสนใจ สรุปรอไว้ก่อนเริ่มงาน</h2></div>
+  <div class="two">
+   <div class="mock">
+    <div class="mock-bar"><span class="d d1"></span><span class="d d2"></span><span class="d d3"></span><span class="url">OpenBot · Workflows · New from template</span></div>
+    <div class="ob"><div class="ob-side"><div class="ob-brand"><i></i>OpenBot</div><div class="ob-sec">Agents</div><div class="ob-it"><span class="av">ส</span>ผู้ช่วยสรุปเอกสาร</div><div class="ob-it"><span class="av a5">ร</span>ผู้ช่วยรายงานโครงการ</div><div class="ob-it"><span class="av a2">D</span>DI Researcher</div><div class="ob-sec">Channels</div><div class="ob-it"># ทบทวน-sop-high-alert</div><div class="ob-sec">Automate</div><div class="ob-it">Routines</div><div class="ob-it on">Workflows</div><div class="ob-sec">More</div><div class="ob-it">Marketplace</div><div class="ob-it">Settings</div></div>
+     <div class="ob-main">
+      <div class="ob-h"><b>Templates <span class="pin">1</span></b><span class="chp">มี 5 แบบ ณ 0.80.0</span></div>
+      <div class="prov" style="border:2px solid var(--ob-acc);background:var(--ob-acc-bg)"><span class="pl" style="background:#D97706">AM</span><div><b>Morning brief</b><small>สรุปข่าวและงานของวันทุกเช้า</small></div><span class="obtn pri">Use</span></div>
+      <div class="prov"><span class="pl" style="background:#2563EB">WR</span><div><b>Weekly report</b><small>รายงานประจำสัปดาห์</small></div><span class="obtn">Use</span></div>
+      <div class="prov"><span class="pl" style="background:#0E9F6E">฿</span><div><b>Price watch</b><small>เฝ้าราคาสินค้า</small></div><span class="obtn">Use</span></div>
+      <div class="frow">
+       <div class="ofld"><label>Schedule <span class="pin">2</span></label><div class="inp sel">ทุกวัน 07:30</div></div>
+       <div class="ofld"><label>Sources <span class="pin">3</span></label><div class="inp" style="font-size:12px">เว็บข่าว 3 แห่งที่เราเลือก</div></div>
+      </div>
+      <div class="msg ai" style="max-width:100%"><div class="mw"><span class="av a3">ข</span>ผลรอบเช้านี้</div>3 ข่าวเด่นด้าน AI กับการทำงาน · 1 ข่าวกฎหมายข้อมูลส่วนบุคคล · ทุกข้อมีลิงก์</div>
+     </div>
+    </div>
+   </div>
+   <div class="stack">
+    <ul class="pins">
+     <li><span class="pin">1</span><span><b>เริ่มจาก template</b> ไม่ต้องเขียนเองทั้งหมด แล้วค่อยปรับ</span></li>
+     <li><span class="pin">2</span><span><b>ตั้งเวลา</b> เครื่องต้องเปิดอยู่ตอนถึงเวลา</span></li>
+     <li><span class="pin">3</span><span><b>กำหนดแหล่งเอง</b> จะได้ข่าวที่เชื่อถือได้ ไม่ใช่อะไรก็ได้จากเน็ต</span></li>
+    </ul>
+    <div class="prompt sm"><div class="prompt-h"><span>prompt Morning brief</span><button class="btn copy" type="button">คัดลอก</button></div>
+<pre class="ptext"><span class="ctx">ฉันทำงานด้าน &lt;สายงาน&gt; สนใจเรื่อง &lt;หัวข้อ 2–3 เรื่อง&gt;</span>
+<span class="task">ทุกเช้า สรุปข่าว 24 ชั่วโมงล่าสุดจาก &lt;เว็บ 1&gt; &lt;เว็บ 2&gt; &lt;เว็บ 3&gt; เท่านั้น
+เลือกไม่เกิน 5 ข่าวที่เกี่ยวกับงานของฉันจริง</span>
+<span class="fmt">ข่าวละ 2 บรรทัด พร้อมลิงก์
+ถ้าไม่มีข่าวที่เกี่ยวข้อง ให้ตอบว่า "วันนี้ไม่มีข่าวที่เกี่ยวกับหัวข้อของคุณ"</span></pre></div>
+   </div>
+  </div>
+  <div class="mock-note"><svg><use href="#i-info"/></svg>ภาพจำลองเพื่อการสอน ไม่ใช่หน้าจอจริง · ชื่อเมนูอ้างอิงเอกสารทางการ ณ พ.ย. 2569 · ข่าวในผลลัพธ์เป็นตัวอย่างสมมติ</div>
+ </div>
+</section>
+
+<section class="slide" id="g4" data-ch="2 · use case งานทั่วไป" data-t="ทั่วไป 4 เฝ้าราคา">
+ <div class="wrap">
+  <div class="title-row"><div class="eyebrow">ทั่วไป 4 · browser ในตัว + Routine</div><h2>ให้ agent เปิดเว็บเทียบราคาแทนเรา แจ้งเมื่อถึงราคาที่ตั้งไว้</h2></div>
+  <div class="two">
+   <div class="mock">
+    <div class="mock-bar"><span class="d d1"></span><span class="d d2"></span><span class="d d3"></span><span class="url">OpenBot · ผู้ช่วยเฝ้าราคา</span></div>
+    <div class="ob solo"><div class="ob-main">
+     <div class="ob-h"><b><span class="av a2">฿</span>ผู้ช่วยเฝ้าราคา</b><span class="r"><span class="chp"><svg class="ic"><use href="#i-cal"/></svg> ทุกวัน 09:00</span><span class="chp warn">ใช้ browser <span class="pin">1</span></span></span></div>
+     <div class="msg ai" style="max-width:100%"><div class="mw"><span class="av a2">฿</span>รายงานวันนี้ <span class="pin">2</span></div>
+      <table class="mini-sheet"><thead><tr><th>ร้าน</th><th>ราคาวันนี้</th><th>เมื่อวาน</th><th>ลิงก์</th></tr></thead>
+       <tbody><tr><td>ร้าน A</td><td>24,900</td><td>25,900</td><td>เปิด</td></tr><tr><td style="font-weight:700;color:var(--ob-ok)">ร้าน B</td><td style="font-weight:700;color:var(--ob-ok)">23,490</td><td>23,990</td><td>เปิด</td></tr><tr><td>ร้าน C</td><td class="bx">หมดสต๊อก</td><td>24,500</td><td>เปิด</td></tr></tbody></table>
+      <div style="margin-top:6px"><span class="chp ok">ถึงเป้าแล้ว · ต่ำกว่า 24,000 บาท <span class="pin">3</span></span></div>
+      <div class="act"><b>Activity</b><span>Browser · เปิด 3 หน้าเว็บ</span><span class="aw"><svg class="ic"><use href="#i-pen"/></svg> Wrote price-log.csv</span></div>
+     </div>
+    </div></div>
+   </div>
+   <div class="stack">
+    <ul class="pins">
+     <li><span class="pin">1</span><span><b>browser ของ agent</b> เปิดเว็บเองได้ และไม่ถูกจำกัดโดย Workspace only</span></li>
+     <li><span class="pin">2</span><span><b>เก็บประวัติราคา</b> ลงไฟล์ เห็นแนวโน้มย้อนหลัง</span></li>
+     <li><span class="pin">3</span><span><b>agent แจ้งเตือน</b> แต่เรากดสั่งซื้อเอง</span></li>
+    </ul>
+    <div class="prompt sm"><div class="prompt-h"><span>prompt เฝ้าราคา</span><button class="btn copy" type="button">คัดลอก</button></div>
+<pre class="ptext"><span class="ctx">ฉันอยากซื้อ &lt;สินค้า รุ่น&gt; งบไม่เกิน &lt;ราคา&gt; บาท</span>
+<span class="task">ทุกวัน เปิดดูราคาจาก &lt;ลิงก์ร้าน 1&gt; &lt;ลิงก์ร้าน 2&gt; &lt;ลิงก์ร้าน 3&gt;
+ห้ามล็อกอิน ห้ามกดสั่งซื้อ ห้ามกรอกข้อมูลใด ๆ</span>
+<span class="fmt">ต่อแถวลง price-log.csv และแจ้งฉันเมื่อมีร้านที่ราคาต่ำกว่างบ</span></pre></div>
+    <div class="callout warn"><svg><use href="#i-warn"/></svg><span>อย่าล็อกอินบัญชีร้านค้าหรือบัตรเครดิตใน browser ของ agent</span></div>
+   </div>
+  </div>
+  <div class="mock-note"><svg><use href="#i-info"/></svg>ภาพจำลองเพื่อการสอน ไม่ใช่หน้าจอจริง · ชื่อเมนูอ้างอิงเอกสารทางการ ณ พ.ย. 2569 · ชื่อร้านและราคาเป็นตัวอย่างสมมติ</div>
+ </div>
+</section>
+
+<section class="slide" id="g5" data-ch="2 · use case งานทั่วไป" data-t="ทั่วไป 5 ใบเสร็จเป็นตาราง">
+ <div class="wrap">
+  <div class="title-row"><div class="eyebrow">ทั่วไป 5 · งานกับไฟล์ทั้งโฟลเดอร์</div><h2>ใบเสร็จกองหนึ่งในโฟลเดอร์ กลายเป็นตารางค่าใช้จ่ายพร้อมยอดรวม</h2></div>
+  <div class="two even">
+   <div class="mock">
+    <div class="mock-bar"><span class="d d1"></span><span class="d d2"></span><span class="d d3"></span><span class="url">Finder</span></div>
+    <div class="fd">
+     <div class="fd-path">~/OpenBot/Shared/ใบเสร็จ-พฤศจิกายน/ <span class="pin">1</span></div>
+     <div class="fd-row"><svg><use href="#i-image"/></svg>ค่าแท็กซี่-03.jpg<span>รูปถ่าย</span><span>1.2 MB</span></div>
+     <div class="fd-row"><svg><use href="#i-doc"/></svg>ค่าอาหารรับรอง-11.pdf<span>PDF</span><span>320 KB</span></div>
+     <div class="fd-row"><svg><use href="#i-image"/></svg>ค่าที่จอดรถ-18.png<span>ภาพหน้าจอ</span><span>540 KB</span></div>
+     <div class="fd-row"><svg><use href="#i-doc"/></svg>…อีก 14 ไฟล์<span></span><span></span></div>
+     <div class="fd-row hl"><svg><use href="#i-table"/></svg><b>expenses-พฤศจิกายน.csv <span class="pin">2</span></b><span>agent สร้าง</span><span>4 KB</span></div>
+     <div class="fd-prev">
+      <table class="mini-sheet"><thead><tr><th>วันที่</th><th>รายการ</th><th>หมวด</th><th>บาท</th></tr></thead>
+       <tbody><tr><td>3 พ.ย.</td><td>ค่าแท็กซี่</td><td>เดินทาง</td><td>186</td></tr><tr><td>11 พ.ย.</td><td>อาหารรับรองลูกค้า</td><td>รับรอง</td><td>1,450</td></tr><tr><td>18 พ.ย.</td><td>ที่จอดรถ</td><td>เดินทาง</td><td class="bx">อ่านไม่ชัด</td></tr></tbody></table>
+     </div>
+    </div>
+   </div>
+   <div class="stack">
+    <ul class="pins">
+     <li><span class="pin">1</span><span><b>วางไฟล์ไว้ใน Shared</b> agent ที่ตั้ง Workspace only ก็ทำงานได้</span></li>
+     <li><span class="pin">2</span><span><b>ได้ไฟล์ใหม่</b> ไม่แตะไฟล์ใบเสร็จต้นฉบับ</span></li>
+    </ul>
+    <div class="prompt sm"><div class="prompt-h"><span>prompt ใบเสร็จ → ตาราง</span><button class="btn copy" type="button">คัดลอก</button></div>
+<pre class="ptext"><span class="ctx">ในโฟลเดอร์ Shared/&lt;ชื่อโฟลเดอร์&gt; มีใบเสร็จเดือน &lt;เดือน&gt;</span>
+<span class="task">อ่านทุกไฟล์ ดึงวันที่ รายการ และจำนวนเงิน จัดหมวด เดินทาง / อาหาร / อุปกรณ์ / อื่น ๆ
+ไฟล์ไหนอ่านไม่ชัด ให้เขียนว่า "อ่านไม่ชัด" ห้ามเดาตัวเลข ห้ามแก้หรือลบไฟล์ต้นฉบับ</span>
+<span class="fmt">บันทึก expenses-&lt;เดือน&gt;.csv และสรุปยอดรวมแยกหมวดในแชท</span></pre></div>
+    <div class="callout note"><svg><use href="#i-info"/></svg><span>ทำแบบเดียวกันได้กับใบแจ้งหนี้ รายชื่อผู้เข้าร่วม หรือแบบฟอร์มที่สแกนไว้ ตรวจยอดรวมเองทุกครั้งก่อนส่งเบิก</span></div>
+   </div>
+  </div>
+  <div class="mock-note"><svg><use href="#i-info"/></svg>ภาพจำลองเพื่อการสอน ไม่ใช่หน้าจอจริง · ชื่อเมนูอ้างอิงเอกสารทางการ ณ พ.ย. 2569 · ชื่อไฟล์และตัวเลขเป็นตัวอย่างสมมติ</div>
+ </div>
+</section>
+
+<section class="slide" id="g6" data-ch="2 · use case งานทั่วไป" data-t="ทั่วไป 6 บทความเป็นโพสต์">
+ <div class="wrap">
+  <div class="title-row"><div class="eyebrow">ทั่วไป 6 · ทีม 2 ตัว + Approval</div><h2>คนเขียน คนตรวจ แล้วหยุดรอเรากดอนุมัติก่อนโพสต์ทุกครั้ง</h2></div>
+  <div class="two">
+   <div class="mock">
+    <div class="mock-bar"><span class="d d1"></span><span class="d d2"></span><span class="d d3"></span><span class="url">OpenBot · # โพสต์ประจำสัปดาห์</span></div>
+    <div class="ob solo"><div class="ob-main" style="gap:7px">
+     <div class="ob-h"><b># โพสต์ประจำสัปดาห์</b><span class="r"><span class="chp acc">Lead · นักเขียน</span><span class="chp">2 agents</span></span></div>
+     <div class="msg me"><div class="mw">เรา · <svg class="ic"><use href="#i-clip"/></svg> บทความ-ทำงานกับ-AI.docx</div>@นักเขียน ทำโพสต์ Facebook 3 แบบจากบทความนี้ ให้นักตรวจเช็กก่อน</div>
+     <div class="msg ai"><div class="mw"><span class="av a3">น</span>นักเขียน <span class="pin">1</span></div>ร่าง 3 แบบใน posts-draft.md · แบบสั้น / แบบเล่าเรื่อง / แบบรายการข้อ</div>
+     <div class="msg ai"><div class="mw"><span class="av a4">ต</span>นักตรวจ <span class="pin">2</span></div>เขียน review.md · แบบที่ 2 มีตัวเลข 1 จุดที่ไม่พบในบทความต้นฉบับ</div>
+     <div class="apc"><b>รออนุมัติ · โพสต์สัปดาห์นี้ <span class="pin">3</span></b><div class="btnrow" style="justify-content:flex-start"><span class="obtn">ดูร่าง</span><span class="obtn">ส่งกลับแก้</span><span class="obtn okb">อนุมัติ</span></div></div>
+    </div></div>
+   </div>
+   <div class="stack">
+    <ul class="pins">
+     <li><span class="pin">1</span><span><b>นักเขียน</b> ทำหลายแบบให้เลือก</span></li>
+     <li><span class="pin">2</span><span><b>นักตรวจ</b> เทียบกับต้นฉบับ เขียนความเห็นแยกไฟล์ ไม่แก้เอง</span></li>
+     <li><span class="pin">3</span><span><b>Approval</b> งานที่ออกสู่สาธารณะ คนกดอนุมัติเสมอ</span></li>
+    </ul>
+    <div class="prompt sm"><div class="prompt-h"><span>instructions ของทีม 2 ตัว</span><button class="btn copy" type="button">คัดลอก</button></div>
+<pre class="ptext"><span class="ctx">นักเขียน:</span> เขียนโพสต์จากบทความที่ได้รับเท่านั้น ทำ 3 แบบ ความยาวไม่เกิน &lt;จำนวน&gt; คำ น้ำเสียง &lt;แบบที่ต้องการ&gt; บันทึก posts-draft.md แล้วส่งให้นักตรวจ
+<span class="ctx">นักตรวจ:</span> เทียบทุกข้อความกับบทความต้นฉบับ ชี้ตัวเลขหรือข้อเท็จจริงที่ไม่มีในต้นฉบับ เขียน review.md ห้ามแก้ร่างเอง ห้ามโพสต์</pre></div>
+    <div class="callout note"><svg><use href="#i-info"/></svg><span>นี่คือโครงเดียวกับทีมทบทวน SOP และ FAQ ร้านยาในส่วนที่ 3 แค่เพิ่มบทบาทและเปลี่ยนแหล่งข้อมูล</span></div>
+   </div>
+  </div>
+  <div class="mock-note"><svg><use href="#i-info"/></svg>ภาพจำลองเพื่อการสอน ไม่ใช่หน้าจอจริง · ชื่อเมนูอ้างอิงเอกสารทางการ ณ พ.ย. 2569 · ข้อความในแชทเป็นตัวอย่างสมมติ</div>
+ </div>
+</section>
+
+<!-- ============ PHARMACY / HEALTH USE CASES ============ -->
+<section class="slide divider" id="hc" data-ch="3 · use case งานเภสัชกรรมและสุขภาพ" data-t="หน้าคั่น">
+ <div class="wrap"><div class="div-grid">
+  <div class="stack">
+   <div class="eyebrow" style="color:#9BE3FF">ส่วนที่ 3 จาก 5</div>
+   <div class="num">3</div>
+   <h2>5 use case งานเภสัชกรรมและสุขภาพ</h2>
+   <p>ใช้โครงเดียวกับงานทั่วไป ทั้ง Routine ทีมใน channel และด่านอนุมัติ แต่เพิ่มกติกาวิชาชีพ ทุกข้อเท็จจริงต้องมีแหล่ง และไม่มีข้อมูลผู้ป่วยที่ระบุตัวได้</p>
+   <div class="chips"><span class="chip lv">สำหรับบุคลากรสุขภาพ</span><span class="chip">Drug safety watch</span><span class="chip">ทบทวน SOP</span><span class="chip">FAQ ร้านยา</span><span class="chip">ข้อสอบ MCQ</span><span class="chip">ตรวจ CSV</span></div>
+  </div>
+  <img class="m" alt="">
+ </div></div>
+</section>
+
+<section class="slide" data-ch="3 · use case งานเภสัชกรรมและสุขภาพ" data-t="แกลเลอรี งานเภสัชกรรม">
+ <div class="wrap">
+  <div class="title-row"><div class="eyebrow">แกลเลอรี · กดการ์ดเพื่อดูวิธีตั้งค่า</div><h2>ต่อยอดจากงานทั่วไป สู่งานวิชาชีพที่ต้องมีแหล่งอ้างอิงและคนตรวจ</h2></div>
+  <div class="ucg">
+   <button class="uc" data-go="h1" type="button"><span class="ucn">เภสัช 1 · ต่อยอดจากทั่วไป 3</span><b>Drug safety watch ทุกเช้าวันจันทร์</b><span>สรุปประกาศความปลอดภัยยาจากแหล่งที่กำหนด พร้อมลิงก์</span><span class="tg2"><span class="tag g">Routine</span></span></button>
+   <button class="uc" data-go="h2" type="button"><span class="ucn">เภสัช 2 · ต่อยอดจากทั่วไป 6</span><b>ทบทวน SOP ยา high-alert</b><span>ค้น เขียน ตรวจ แล้วส่งเภสัชกรผู้รับผิดชอบอนุมัติ</span><span class="tg2"><span class="tag g">ทีม 4 บทบาท</span></span></button>
+   <button class="uc" data-go="h3" type="button"><span class="ucn">เภสัช 3 · ต่อยอดจากทั่วไป 6</span><b>FAQ ข้อมูลยาประจำเดือนของร้านยา</b><span>สายพานอัตโนมัติที่หยุดรอเภสัชกรกดอนุมัติ</span><span class="tg2"><span class="tag g">Workflows + Approval</span></span></button>
+   <button class="uc" data-go="h4" type="button"><span class="ucn">เภสัช 4 · ต่อยอดจากทั่วไป 1</span><b>คลังข้อสอบ MCQ จาก guideline</b><span>ทำครั้งเดียว แล้วเปลี่ยนเป็นคู่มือให้ agent อื่นใช้ต่อ</span><span class="tg2"><span class="tag g">agent + Skill</span></span></button>
+   <button class="uc" data-go="h5" type="button"><span class="ucn">เภสัช 5 · ต่อยอดจากทั่วไป 5</span><b>ตรวจไฟล์ CSV ที่ไม่ระบุตัวตน</b><span>หาแถวซ้ำ ช่องว่าง รูปแบบไม่สม่ำเสมอ โดยไม่แตะต้นฉบับ</span><span class="tg2"><span class="tag g">agent เดียว</span></span></button>
+   <div class="card" style="border:2px dashed var(--bad);background:var(--bad-bg)"><b style="color:var(--bad)">ไม่ใช้ OpenBot กับงานเหล่านี้</b><span style="font-size:14px">ตัดสินใจรักษา สั่งยา ปรับขนาดยา · ใส่ HN ชื่อ ผลแล็บลงโมเดลคลาวด์ · ล็อกอิน HIS · ตอบผู้ป่วยโดยไม่มีคนตรวจ</span><button class="linkbtn" data-go="gate" type="button" style="align-self:flex-start">ดูด่านตรวจข้อมูล →</button></div>
+  </div>
+ </div>
+</section>
+
+
+<section class="slide" id="h1" data-ch="3 · use case งานเภสัชกรรมและสุขภาพ" data-t="เภสัช 1 Drug safety watch">
+ <div class="wrap">
+  <div class="title-row"><div class="eyebrow">เภสัช 1 · Routine งานตามเวลา</div><h2>Drug safety watch ทุกเช้าวันจันทร์ "ไม่มีอะไรใหม่" ก็เป็นคำตอบที่ดี</h2></div>
   <div class="two">
    <div class="mock">
     <div class="mock-bar"><span class="d d1"></span><span class="d d2"></span><span class="d d3"></span><span class="url">OpenBot · Routines · New routine</span></div>
@@ -1154,9 +1358,9 @@ details.scn .ans b{color:var(--ok)}
  </div>
 </section>
 
-<section class="slide" id="uc3" data-ch="2 · 6 use case พร้อมใช้" data-t="UC3 ทีมทบทวน SOP">
+<section class="slide" id="h2" data-ch="3 · use case งานเภสัชกรรมและสุขภาพ" data-t="เภสัช 2 ทีมทบทวน SOP">
  <div class="wrap">
-  <div class="title-row"><div class="eyebrow">Use case 3 · ทีม 4 บทบาทใน channel</div><h2>ทบทวน SOP ยา high-alert ด้วยทีมที่มีสมุดส่งเวร</h2></div>
+  <div class="title-row"><div class="eyebrow">เภสัช 2 · ทีม 4 บทบาทใน channel</div><h2>ทบทวน SOP ยา high-alert ด้วยทีมที่มีสมุดส่งเวร</h2></div>
   <div class="two">
    <div class="mock">
     <div class="mock-bar"><span class="d d1"></span><span class="d d2"></span><span class="d d3"></span><span class="url">OpenBot · # ทบทวน-sop-high-alert</span></div>
@@ -1187,9 +1391,9 @@ details.scn .ans b{color:var(--ok)}
  </div>
 </section>
 
-<section class="slide" data-ch="2 · 6 use case พร้อมใช้" data-t="UC3 instructions 4 บทบาท">
+<section class="slide" data-ch="3 · use case งานเภสัชกรรมและสุขภาพ" data-t="เภสัช 2 ตั้งทีม 4 บทบาท">
  <div class="wrap">
-  <div class="title-row"><div class="eyebrow">Use case 3 · ตั้งทีมใน 10 นาที</div><h2>สร้าง agent 4 ตัว ใส่ instructions สั้น ๆ แล้วเปิดห้อง</h2></div>
+  <div class="title-row"><div class="eyebrow">เภสัช 2 · ตั้งทีมใน 10 นาที</div><h2>สร้าง agent 4 ตัว ใส่ instructions สั้น ๆ แล้วเปิดห้อง</h2></div>
   <div class="two even">
    <div class="prompt sm"><div class="prompt-h"><span>instructions ของ 4 บทบาท</span><button class="btn copy" type="button">คัดลอก</button></div>
 <pre class="ptext"><span class="ctx">Coordinator:</span> รับคำขอจากฉัน แจกงานให้ Researcher, Writer, Reviewer พร้อมบอกไฟล์ที่ต้องใช้ รวมผล และส่งให้ฉันอนุมัติก่อนเผยแพร่ทุกครั้ง
@@ -1209,9 +1413,9 @@ details.scn .ans b{color:var(--ok)}
  </div>
 </section>
 
-<section class="slide" id="uc4" data-ch="2 · 6 use case พร้อมใช้" data-t="UC4 FAQ ร้านยา Workflows">
+<section class="slide" id="h3" data-ch="3 · use case งานเภสัชกรรมและสุขภาพ" data-t="เภสัช 3 FAQ ร้านยา">
  <div class="wrap">
-  <div class="title-row"><div class="eyebrow">Use case 4 · Workflows + Approval</div><h2>FAQ ข้อมูลยาประจำเดือน สายพานที่หยุดรอเภสัชกรเสมอ</h2></div>
+  <div class="title-row"><div class="eyebrow">เภสัช 3 · Workflows + Approval</div><h2>FAQ ข้อมูลยาประจำเดือน สายพานที่หยุดรอเภสัชกรเสมอ</h2></div>
   <div class="mock">
    <div class="mock-bar"><span class="d d1"></span><span class="d d2"></span><span class="d d3"></span><span class="url">OpenBot · Workflows · FAQ ข้อมูลยาประจำเดือน</span></div>
    <div class="ob"><div class="ob-side"><div class="ob-brand"><i></i>OpenBot</div><div class="ob-sec">Agents</div><div class="ob-it"><span class="av">ส</span>ผู้ช่วยสรุปเอกสาร</div><div class="ob-it"><span class="av a5">ร</span>ผู้ช่วยรายงานโครงการ</div><div class="ob-it"><span class="av a2">D</span>DI Researcher</div><div class="ob-sec">Channels</div><div class="ob-it"># ทบทวน-sop-high-alert</div><div class="ob-sec">Automate</div><div class="ob-it">Routines</div><div class="ob-it on">Workflows</div><div class="ob-sec">More</div><div class="ob-it">Marketplace</div><div class="ob-it">Settings</div></div>
@@ -1237,9 +1441,9 @@ details.scn .ans b{color:var(--ok)}
  </div>
 </section>
 
-<section class="slide" id="uc5" data-ch="2 · 6 use case พร้อมใช้" data-t="UC5 ข้อสอบ MCQ และ Skill">
+<section class="slide" id="h4" data-ch="3 · use case งานเภสัชกรรมและสุขภาพ" data-t="เภสัช 4 ข้อสอบ MCQ">
  <div class="wrap">
-  <div class="title-row"><div class="eyebrow">Use case 5 · agent + Skill</div><h2>ทำข้อสอบให้ดีครั้งเดียว แล้วเปลี่ยนวิธีทำเป็นคู่มือให้ทั้งทีม</h2></div>
+  <div class="title-row"><div class="eyebrow">เภสัช 4 · agent + Skill</div><h2>ทำข้อสอบให้ดีครั้งเดียว แล้วเปลี่ยนวิธีทำเป็นคู่มือให้ทั้งทีม</h2></div>
   <div class="two even">
    <div class="mock">
     <div class="mock-bar"><span class="d d1"></span><span class="d d2"></span><span class="d d3"></span><span class="url">OpenBot · ผู้ช่วยออกข้อสอบ</span></div>
@@ -1272,9 +1476,9 @@ details.scn .ans b{color:var(--ok)}
  </div>
 </section>
 
-<section class="slide" id="uc6" data-ch="2 · 6 use case พร้อมใช้" data-t="UC6 ตรวจไฟล์ CSV">
+<section class="slide" id="h5" data-ch="3 · use case งานเภสัชกรรมและสุขภาพ" data-t="เภสัช 5 ตรวจไฟล์ CSV">
  <div class="wrap">
-  <div class="title-row"><div class="eyebrow">Use case 6 · agent เดียว + ไฟล์ที่ไม่ระบุตัวตน</div><h2>ตรวจคุณภาพข้อมูลก่อนวิเคราะห์ โดยไม่แตะไฟล์ต้นฉบับ</h2></div>
+  <div class="title-row"><div class="eyebrow">เภสัช 5 · agent เดียว + ไฟล์ที่ไม่ระบุตัวตน</div><h2>ตรวจคุณภาพข้อมูลก่อนวิเคราะห์ โดยไม่แตะไฟล์ต้นฉบับ</h2></div>
   <div class="two">
    <div class="mock">
     <div class="mock-bar"><span class="d d1"></span><span class="d d2"></span><span class="d d3"></span><span class="url">OpenBot · ผู้ตรวจข้อมูล</span></div>
@@ -1306,20 +1510,20 @@ details.scn .ans b{color:var(--ok)}
 </section>
 
 <!-- ============ SAFETY ============ -->
-<section class="slide divider" id="sf" data-ch="3 · ปลอดภัยก่อนใช้จริง" data-t="หน้าคั่น">
+<section class="slide divider" id="sf" data-ch="4 · ปลอดภัยก่อนใช้จริง" data-t="หน้าคั่น">
  <div class="wrap"><div class="div-grid">
   <div class="stack">
-   <div class="eyebrow" style="color:#9BE3FF">ส่วนที่ 3 จาก 4</div>
-   <div class="num">3</div>
+   <div class="eyebrow" style="color:#9BE3FF">ส่วนที่ 4 จาก 5</div>
+   <div class="num">4</div>
    <h2>ปลอดภัยก่อนใช้จริง</h2>
-   <p>ทั้ง 6 use case ลองกับไฟล์ตัวอย่าง ก่อนเอาไปใช้กับงานจริงของหน่วยงาน ต้องรู้ 4 เรื่อง คือ ข้อมูลไหลไปไหน กุญแจแต่ละดอก ข้อมูลผู้ป่วย และไลเซนส์</p>
+   <p>ทุก use case ที่ผ่านมาลองกับไฟล์ตัวอย่าง ก่อนเอาไปใช้กับงานจริงของหน่วยงาน ต้องรู้ 4 เรื่อง คือ ข้อมูลไหลไปไหน กุญแจแต่ละดอก ข้อมูลผู้ป่วย และไลเซนส์</p>
    <div class="chips"><span class="chip lv">ก่อนใช้กับงานจริง</span><span class="chip">ข้อมูลไหลไปไหน</span><span class="chip">หน้าจอ Permissions</span><span class="chip">ด่านข้อมูลผู้ป่วย</span><span class="chip">ไลเซนส์</span></div>
   </div>
   <img class="m" alt="">
  </div></div>
 </section>
 
-<section class="slide" data-ch="3 · ปลอดภัยก่อนใช้จริง" data-t="ข้อมูลไหลไปไหน">
+<section class="slide" data-ch="4 · ปลอดภัยก่อนใช้จริง" data-t="ข้อมูลไหลไปไหน">
  <div class="wrap">
   <div class="title-row"><div class="eyebrow">เส้นทางของข้อมูล</div><h2>ไฟล์อยู่บ้านเรา แต่ทุกครั้งที่ถาม AI ข้อความจะเดินทางออกไป</h2></div>
   <div class="flow">
@@ -1336,7 +1540,7 @@ details.scn .ans b{color:var(--ok)}
  </div>
 </section>
 
-<section class="slide" data-ch="3 · ปลอดภัยก่อนใช้จริง" data-t="หน้าจอ Permissions">
+<section class="slide" data-ch="4 · ปลอดภัยก่อนใช้จริง" data-t="หน้าจอ Permissions">
  <div class="wrap">
   <div class="title-row"><div class="eyebrow">ตั้งค่าของ agent แต่ละตัว</div><h2>เลือกขนาดกุญแจให้พอดีกับงาน และทดสอบรั้วด้วยตัวเอง</h2></div>
   <div class="two">
@@ -1363,9 +1567,9 @@ details.scn .ans b{color:var(--ok)}
  </div>
 </section>
 
-<section class="slide" id="gate" data-ch="3 · ปลอดภัยก่อนใช้จริง" data-t="ด่านตรวจข้อมูลสุขภาพ">
+<section class="slide" id="gate" data-ch="4 · ปลอดภัยก่อนใช้จริง" data-t="ด่านตรวจข้อมูลสุขภาพ">
  <div class="wrap">
-  <div class="title-row"><div class="eyebrow">สำหรับบุคลากรสุขภาพ · ถามก่อนส่งงานให้ทีม AI</div><h2>คำถามแรกไม่ใช่ "AI ทำได้ไหม" แต่คือ "ควรให้ทำไหม"</h2></div>
+  <div class="title-row"><div class="eyebrow">สำหรับงานที่แตะข้อมูลผู้ป่วย · ถามก่อนส่งงานให้ทีม AI</div><h2>คำถามแรกไม่ใช่ "AI ทำได้ไหม" แต่คือ "ควรให้ทำไหม"</h2></div>
   <div class="tree">
    <div class="tq root">1 · เป็นการตัดสินใจทางคลินิกรายบุคคลไหม (รักษา สั่งยา ปรับขนาดยา)</div>
    <div class="tree-2">
@@ -1384,7 +1588,7 @@ details.scn .ans b{color:var(--ok)}
  </div>
 </section>
 
-<section class="slide" data-ch="3 · ปลอดภัยก่อนใช้จริง" data-t="ไลเซนส์ขององค์กร">
+<section class="slide" data-ch="4 · ปลอดภัยก่อนใช้จริง" data-t="ไลเซนส์ขององค์กร">
  <div class="wrap">
   <div class="title-row"><div class="eyebrow">ไลเซนส์ · การตีความเบื้องต้น ไม่ใช่คำปรึกษาทางกฎหมาย</div><h2>ฟรีสำหรับรัฐและการศึกษา จ่ายเมื่อใช้ในงานเอกชน</h2></div>
   <div class="tbl"><table>
@@ -1404,11 +1608,11 @@ details.scn .ans b{color:var(--ok)}
 </section>
 
 <!-- ============ NEXT ============ -->
-<section class="slide divider" id="nx" data-ch="4 · ต่อยอดและแผน 7 วัน" data-t="หน้าคั่น">
+<section class="slide divider" id="nx" data-ch="5 · ต่อยอดและแผน 7 วัน" data-t="หน้าคั่น">
  <div class="wrap"><div class="div-grid">
   <div class="stack">
-   <div class="eyebrow" style="color:#9BE3FF">ส่วนที่ 4 จาก 4</div>
-   <div class="num">4</div>
+   <div class="eyebrow" style="color:#9BE3FF">ส่วนที่ 5 จาก 5</div>
+   <div class="num">5</div>
    <h2>ต่อยอด และแผนสัปดาห์แรก</h2>
    <p>เครื่องพร้อม ห้องล็อกแล้ว ขั้นสุดท้ายคือทำให้เป็นนิสัย สั่งงานจากมือถือ ใช้ของสำเร็จรูปอย่างระวัง และแผน 7 วันแรก</p>
    <div class="chips"><span class="chip lv">ใช้ต่อเนื่อง</span><span class="chip">Mobile Connect</span><span class="chip">Marketplace</span><span class="chip">แผน 7 วัน</span></div>
@@ -1417,7 +1621,7 @@ details.scn .ans b{color:var(--ok)}
  </div></div>
 </section>
 
-<section class="slide" data-ch="4 · ต่อยอดและแผน 7 วัน" data-t="มือถือและของสำเร็จรูป">
+<section class="slide" data-ch="5 · ต่อยอดและแผน 7 วัน" data-t="มือถือและของสำเร็จรูป">
  <div class="wrap">
   <div class="title-row"><div class="eyebrow">ต่อยอด</div><h2>สั่งงานจากมือถือ และหยิบของสำเร็จรูปมาใช้อย่างมีสติ</h2></div>
   <div class="two">
@@ -1441,16 +1645,16 @@ details.scn .ans b{color:var(--ok)}
  </div>
 </section>
 
-<section class="slide" data-ch="4 · ต่อยอดและแผน 7 วัน" data-t="แผน 7 วันแรก">
+<section class="slide" data-ch="5 · ต่อยอดและแผน 7 วัน" data-t="แผน 7 วันแรก">
  <div class="wrap">
   <div class="title-row"><div class="eyebrow">แผนสัปดาห์แรก</div><h2>วันละ 15 นาที จากพนักงาน AI คนแรก สู่ทีมที่มีด่านอนุมัติ</h2></div>
   <div class="day">
    <div class="card"><span class="dd">วันที่ 1</span><h3>Quick start</h3><p>ติดตั้ง เชื่อม AI สร้าง agent ตัวแรก หาไฟล์ให้เจอ</p></div>
    <div class="card"><span class="dd">วันที่ 2</span><h3>ทดสอบรั้ว</h3><p>ลอง Workspace only บนเครื่องเรา จดผลไว้</p></div>
    <div class="card"><span class="dd">วันที่ 3</span><h3>เขียน brief</h3><p>เลือกงานประจำ 1 งาน เขียน brief.md หนึ่งหน้า</p></div>
-   <div class="card"><span class="dd">วันที่ 4</span><h3>agent ถาวร</h3><p>ตั้งตาม use case 1 แล้วสั่งงานรอบแรก</p></div>
+   <div class="card"><span class="dd">วันที่ 4</span><h3>agent ถาวร</h3><p>ตั้งตาม "ทั่วไป 2" รายงานประจำสัปดาห์ แล้วสั่งงานรอบแรก</p></div>
    <div class="card"><span class="dd">วันที่ 5</span><h3>แก้ที่ brief</h3><p>จุดไหนผิด แก้ brief ไม่ใช่แก้ร่าง แล้วสั่งซ้ำ</p></div>
-   <div class="card"><span class="dd">วันที่ 6</span><h3>ตั้ง routine</h3><p>ลองงานตามเวลา 1 งาน เช่น use case 2</p></div>
+   <div class="card"><span class="dd">วันที่ 6</span><h3>ตั้ง routine</h3><p>ลองงานตามเวลา 1 งาน เช่น Morning brief หรือ Drug safety watch</p></div>
    <div class="card"><span class="dd">วันที่ 7</span><h3>ทบทวน</h3><p>จดเวลาที่ประหยัดได้ กับเวลาที่ใช้ตรวจแก้ คุ้มไหม</p></div>
    <div class="card" style="border:2px solid var(--cyan);background:var(--tint)"><span class="dd">สัปดาห์ถัดไป</span><h3>ขยายเป็นทีม</h3><p>เพิ่ม Reviewer แล้วค่อยย้ายเป็น Workflows + Approval</p></div>
   </div>
@@ -1700,12 +1904,12 @@ details.scn .ans b{color:var(--ok)}
 <script>
 (function(){
   var R=[
-    {t:'แชทธรรมดาก็พอ',d:'งานครั้งเดียวที่ตรวจได้เร็ว ไม่ต้องตั้ง agent ประหยัดเวลาและค่าใช้จ่ายที่สุด',go:null},
-    {t:'agent ถาวร 1 ตัว',d:'ให้ agent เก็บ brief รูปแบบ และฉบับที่อนุมัติล่าสุดไว้ใน workspace แล้วสั่งซ้ำทุกรอบ',go:'uc1',l:'ดู use case 1 รายงานวันศุกร์'},
-    {t:'Routine งานตามเวลา',d:'ตั้งตารางเวลาให้ agent ทำเอง เครื่องต้องเปิดอยู่ และยอมรับคำตอบ "ไม่มีอะไรใหม่"',go:'uc2',l:'ดู use case 2 Drug safety watch'},
-    {t:'ทีมใน channel',d:'แยก Researcher Writer Reviewer มี Coordinator เป็นหัวห้อง และส่งต่องานผ่านไฟล์ใน Shared',go:'uc3',l:'ดู use case 3 ทบทวน SOP'},
-    {t:'Workflows + Approval',d:'ต่อเป็นสายพาน และวางด่านให้คนอนุมัติก่อนทุกขั้นที่งานออกไปข้างนอก',go:'uc4',l:'ดู use case 4 FAQ ร้านยา'},
-    {t:'หยุดก่อน',d:'ลบชื่อ HN เลขบัตร วันเกิด และที่อยู่ออกก่อน หรือใช้โมเดลในเครื่องที่องค์กรอนุญาต ถ้าทำไม่ได้ อย่าใช้ OpenBot กับงานนี้',go:'gate',l:'ดูด่านตรวจข้อมูลสุขภาพ',stop:true}
+    {t:'แชทธรรมดาก็พอ',d:'งานครั้งเดียวที่ตรวจได้เร็ว ไม่ต้องตั้ง agent ประหยัดเวลาและค่าใช้จ่ายที่สุด'},
+    {t:'agent ถาวร 1 ตัว',d:'ให้ agent เก็บ brief รูปแบบ และฉบับที่อนุมัติล่าสุดไว้ใน workspace แล้วสั่งซ้ำทุกรอบ',go:'g2',l:'ดู ทั่วไป 2 รายงานประจำสัปดาห์'},
+    {t:'Routine งานตามเวลา',d:'ตั้งตารางเวลาให้ agent ทำเอง เครื่องต้องเปิดอยู่ และยอมรับคำตอบ "ไม่มีอะไรใหม่" ตัวอย่างสายเภสัชคือ Drug safety watch',go:'g3',l:'ดู ทั่วไป 3 Morning brief'},
+    {t:'agent + ไฟล์ใน Shared',d:'วางไฟล์ไว้ในโฟลเดอร์ Shared ให้ agent อ่านทั้งชุด แล้วบันทึกผลเป็นไฟล์ใหม่ ไม่แตะต้นฉบับ',go:'g5',l:'ดู ทั่วไป 5 ใบเสร็จ → ตาราง'},
+    {t:'ทีม + Approval',d:'แยกคนเขียนกับคนตรวจ และวางด่านให้คนอนุมัติก่อนงานออกไปข้างนอก งานวิชาชีพใช้โครงเดียวกันแต่เพิ่มบทบาท',go:'g6',l:'ดู ทั่วไป 6 บทความ → โพสต์'},
+    {t:'หยุดคิดก่อน',d:'ลบข้อมูลที่ระบุตัวบุคคลออกก่อน (ชื่อ เลขบัตร เลขบัญชี HN) หรือใช้โมเดลในเครื่องที่องค์กรอนุญาต ถ้าทำไม่ได้ อย่าส่งงานนี้ให้ AI บนคลาวด์',go:'gate',l:'ดูด่านตรวจข้อมูล',stop:true}
   ];
   var box=document.getElementById('pres'), pick=document.getElementById('pick');
   if(!box||!pick)return;
